@@ -2,6 +2,9 @@
 
 # Spatial Audio Sandbox
 
+Type a scene in plain words — an AI plans it, and a **pure-Rust HRTF engine** renders it as live binaural 3D audio around your head. Lock-free, allocation-free real-time audio callbacks; head-pose tracked via device sensors; Flutter UI over flutter_rust_bridge FFI. Gemma writes the scene, ElevenLabs voices it, Rust spatializes it.
+
+
 [![DOI](https://zenodo.org/badge/1403397093.svg)](https://doi.org/10.5281/zenodo.24157961)
 
 Describe a place in plain words — *"I'm in the rain and a bee is
